@@ -19,8 +19,9 @@
 run `python3 branding/build_card.py` from the repository root.
 The thank-you print PDF supplies the CMYK scene and gold wordmark.
 The build crops the upper wall to fit, removes the thank-you lettering,
-and sets the business copy as embedded text. The original
-`Business_Card_Artwork.pdf` supplies only the page geometry and print profile.
+and sets the tagline, URL and phone as embedded text. The original
+`Business_Card_Artwork.pdf` supplies the printed category scroll, page
+geometry and print profile.
 Review both pieces on the same stock before ordering. Submit only
 `Business_Card_GotPrint_Print.pdf` for business cards.
 
