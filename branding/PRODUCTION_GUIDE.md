@@ -15,11 +15,14 @@
 ## Changing the business card number
 
 **561-123-4567 is a placeholder. Replace it before ordering.** Edit `PHONE` in
-`branding/build_card.py`. With Pillow and PyMuPDF installed, run
-`python3 branding/build_card.py` from the repository root. The script uses
-`Business_Card_Artwork.pdf` as the untouched background source and rebuilds
-`Business_Card_GotPrint_Print.pdf` with centered, embedded text. Check the
-number on the proof and submit only the rebuilt print PDF.
+`branding/build_card.py`. With PyMuPDF, NumPy and opencv-python-headless installed,
+run `python3 branding/build_card.py` from the repository root.
+The thank-you print PDF supplies the CMYK scene and gold wordmark.
+The build crops the upper wall to fit, removes the thank-you lettering,
+and sets the business copy as embedded text. The original
+`Business_Card_Artwork.pdf` supplies only the page geometry and print profile.
+Review both pieces on the same stock before ordering. Submit only
+`Business_Card_GotPrint_Print.pdf` for business cards.
 
 ## Banner sharpness check
 
