@@ -3,7 +3,7 @@
 Compiled 2026-12-15 for Derek; updated 2026-12-15 with Jensen Beach thrift stores and consignment/resale shops (Derek approved both additions) (likely Yamiry's inventory scouting for Yami's Attic Treasures).
 Grouped by chain/type as requested. Addresses, phones, and hours verified via Places listings and web search on 2026-12-15; hours change — call ahead before a special trip. Anything not confirmed is marked unverified.
 
-**Counts:** Goodwill 8 (+ Jensen Beach below) · Humane Society thrift shops 3 · Salvation Army 2 open (+1 permanently closed) · Other charity/independent thrift 14 · Jensen Beach thrift 7 · Consignment/resale 6 · **Total 40 open stores listed**
+**Counts:** Goodwill 10 (8 + 2 Jensen Beach) · Humane Society thrift shops 3 · Salvation Army 2 open (+1 permanently closed) · Charity/independent thrift 19 (14 + 5 Jensen Beach) · Consignment/resale 6 · **Total 40 open stores listed**
 
 ---
 
