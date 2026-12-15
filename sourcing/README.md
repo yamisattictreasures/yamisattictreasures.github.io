@@ -11,6 +11,8 @@ Inventory scouting for Yamiry's Yami's Attic Treasures eBay business: where to s
 ## Dashboard
 A mobile-first dashboard built from this list lives in Muse as the Space "Treasure Coast Thrift Dashboard" (slug: treasure-coast-thrift-dashboard): filter by city/chain, search, open-now status, tap-to-call, tap-for-directions. The markdown file here is the source of truth; update it first, then refresh the dashboard.
 
+The self-contained, phone-tuned copy is `dashboard.html` in this folder (open it directly on a phone or in a browser). It embeds Yami's banner at full resolution — the base64 is byte-identical to `branding/YAT_Banner_Master_3200x725.png`; never swap in a downscaled/JPEG copy. Store data lives in the `STORES` array inside it; counts and the header are derived from that array.
+
 ## Mileage log
 Alfred (Muse) keeps Yamiry's inventory-scouting mileage log for taxes (started 2026-12-14): date, destination, purpose, miles, IRS-rate deduction, running total. Trips are fed in by Derek/Yamiry; no trips logged yet as of 2026-12-15.
 
