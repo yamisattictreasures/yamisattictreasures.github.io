@@ -1,0 +1,3 @@
+# Only the standalone storefront belongs in the Workers asset bundle.
+*
+!/index.html
